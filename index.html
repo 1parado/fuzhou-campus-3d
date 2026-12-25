@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <title>福州软件职业技术学院 · 校园 3D 漫游</title>
+  <meta name="description" content="福州软件职业技术学院校园 3D 漫游原型：全景预览、角色漫游、地点介绍。">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232f6fd0'/%3E%3Cpath d='M12 46V28l20-12 20 12v18z' fill='%23fff'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./styles/main.css">
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "./vendor/three/three.module.js",
+        "three/addons/controls/OrbitControls.js": "./vendor/three/OrbitControls.js"
+      }
+    }
+  </script>
+</head>
+<body>
+  <canvas id="scene" aria-label="校园 3D 场景"></canvas>
+  <div id="markers"></div>
+
+  <header class="glass topbar">
+    <div class="topbar__title">
+      <strong id="school-name">福州软件职业技术学院</strong>
+      <span id="school-coord" class="topbar__sub"></span>
+    </div>
+    <div class="topbar__actions">
+      <div class="seg" role="group" aria-label="视角切换">
+        <button id="btn-overview" class="seg__btn is-on" type="button">全景</button>
+        <button id="btn-follow" class="seg__btn" type="button">跟随</button>
+      </div>
+      <button id="btn-gender" class="icon-btn" type="button" title="切换角色性别" aria-label="切换角色性别">👨</button>
+      <button id="btn-reset" class="icon-btn" type="button" title="复位镜头（R）" aria-label="复位镜头">⟲</button>
+      <button id="btn-help" class="icon-btn" type="button" title="操作说明（H）" aria-label="操作说明">?</button>
+    </div>
+  </header>
+
+  <div class="glass where" id="where" hidden></div>
+
+  <aside class="glass places" id="places">
+    <button class="places__head" id="places-toggle" type="button" aria-expanded="true">
+      <span>地点</span>
+      <span class="places__count" id="places-count"></span>
+      <span class="places__chevron" aria-hidden="true">▾</span>
+    </button>
+    <ul class="places__list" id="places-list"></ul>
+  </aside>
+
+  <div class="glass minimap" id="minimap-box">
+    <canvas id="minimap" aria-label="校园小地图"></canvas>
+    <div class="minimap__links">
+      <span>在地图中打开</span>
+      <a id="link-amap" target="_blank" rel="noopener noreferrer">高德</a>
+      <a id="link-baidu" target="_blank" rel="noopener noreferrer">百度</a>
+    </div>
+  </div>
+
+  <section class="glass card" id="card" hidden aria-live="polite">
+    <button class="card__close" id="card-close" type="button" aria-label="关闭">×</button>
+    <div class="card__head">
+      <span class="card__icon" id="card-icon"></span>
+      <div>
+        <h2 id="card-title"></h2>
+        <p id="card-summary"></p>
+      </div>
+    </div>
+    <p class="card__detail" id="card-detail"></p>
+    <ul class="card__tags" id="card-tags"></ul>
+    <div class="card__meta">
+      <span id="card-hours"></span>
+      <span id="card-distance"></span>
+    </div>
+    <div class="card__actions">
+      <button id="card-go" class="btn btn--primary" type="button">到这里</button>
+      <button id="card-teleport" class="btn" type="button">传送</button>
+      <button id="card-focus" class="btn" type="button">查看位置</button>
+    </div>
+  </section>
+
+  <div class="joystick" id="joystick" hidden>
+    <div class="joystick__knob" id="joystick-knob"></div>
+  </div>
+
+  <button class="glass hint" id="hint" type="button" hidden></button>
+
+  <div class="toast" id="toast" role="status"></div>
+  <div id="fade" aria-hidden="true"></div>
+
+  <div class="glass help" id="help" hidden>
+    <h2>操作说明</h2>
+    <ul>
+      <li><b>移动</b>：W A S D / 方向键；Shift 加速跑</li>
+      <li><b>镜头</b>：拖拽旋转，滚轮或双指缩放，全景下可拖动平移</li>
+      <li><b>视角</b>：V 或右上角按钮切换 全景 / 跟随</li>
+      <li><b>地点</b>：点击标记、建筑或右侧列表查看介绍</li>
+      <li><b>到这里</b>：角色自动走向该地点门口</li>
+      <li><b>门</b>：走近自动打开，点击门板手动开关</li>
+      <li><b>室内</b>：走进建筑后屋顶隐藏，可进入教室、宿舍、食堂</li>
+      <li><b>单车</b>：走近共享单车按 E 骑车，再按 E 下车</li>
+      <li><b>传送</b>：卡片里点"传送"直接到门口</li>
+      <li><b>角色</b>：顶栏按钮切换男生 / 女生</li>
+      <li><b>其他</b>：R 复位镜头，Esc 关闭卡片，H 打开本说明</li>
+    </ul>
+    <p class="help__note">手机：左下角摇杆移动，单指旋转，双指缩放。</p>
+    <button id="help-close" class="btn btn--primary" type="button">知道了</button>
+  </div>
+
+  <div class="loading" id="loading">
+    <div class="glass loading__box">
+      <strong>正在生成校园…</strong>
+      <span id="loading-text">加载配置与场景</span>
+    </div>
+  </div>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

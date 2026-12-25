@@ -1,0 +1,1202 @@
+{
+  "meta": {
+    "school": "福州软件职业技术学院",
+    "campus": "文岭校区",
+    "address": "福建省福州市长乐区滨海大道999号",
+    "origin": {
+      "lat": 25.972478,
+      "lng": 119.699535
+    },
+    "note": "坐标单位为米，x 向东、z 向南；建筑布局为示意近似，可按总平面图校准。"
+  },
+  "theme": {
+    "sky": "#cfe6f5",
+    "fog": {
+      "color": "#e8f3f9",
+      "near": 800,
+      "far": 3600
+    },
+    "colors": {
+      "outer": "#c7cbbd",
+      "ground": "#8db87c",
+      "road": "#5c6168",
+      "path": "#b8b1a3",
+      "corridor": "#d8d2c6",
+      "corridorRoof": "#f2efe8",
+      "plaza": "#cfc8ba",
+      "gate": "#a39d92",
+      "admin": "#d9cdb8",
+      "library": "#e8dfcf",
+      "academic": "#b5553f",
+      "lab": "#7c93a8",
+      "canteen": "#e8a33d",
+      "dorm": "#a9bfa8",
+      "market": "#c9a27a",
+      "gym": "#6fa8dc",
+      "track": "#c0563e",
+      "field": "#5fa052",
+      "court": "#3f7f8f",
+      "tree": "#3f7d4e",
+      "treeAlt": "#2f6b46",
+      "treeCone": "#4f9463",
+      "trunk": "#6b4f3a",
+      "lamp": "#f6e7b0",
+      "door": "#4a3a30",
+      "window": "#4f6f8f"
+    },
+    "roofColors": {
+      "gate": "#8b857b",
+      "admin": "#9c4a3a",
+      "library": "#2f4a6b",
+      "academic": "#4a4e57",
+      "lab": "#59616b",
+      "canteen": "#8c4a32",
+      "dorm": "#6b7078",
+      "market": "#7a6a58",
+      "gym": "#e9eef2"
+    },
+    "skyTop": "#6fb0e8",
+    "skyHorizon": "#e8f3f9",
+    "interior": {
+      "floor": "#d9d2c5",
+      "floorStyle": "tile",
+      "wall": "#f1ede4",
+      "desk": "#c9a57a",
+      "pcDesk": "#b9c2c9",
+      "table": "#c9a57a",
+      "podium": "#8a6a4b",
+      "board": "#2f4a3c",
+      "bed": "#e6e0d4",
+      "wardrobe": "#8a6a4b",
+      "shelf": "#9a7b5a",
+      "counter": "#b9c2c9",
+      "chair": "#5b7fa6",
+      "hoop": "#d9534f",
+      "screen": "#2b3440",
+      "entryDoor": "#6f8ba3",
+      "roomDoor": "#9a7b5a"
+    },
+    "interiorStyles": {
+      "academic": { "floor": "#e4ddcf", "floorStyle": "tile", "wall": "#f5f1e8" },
+      "lab": { "floor": "#c6d1d9", "floorStyle": "tile", "wall": "#e6edf2" },
+      "dorm": { "floor": "#c9986a", "floorStyle": "wood", "wall": "#f7ead9" },
+      "library": { "floor": "#b8875a", "floorStyle": "wood", "wall": "#f3ebdd" },
+      "canteen": { "floor": "#f1e4cc", "floorStyle": "tile", "wall": "#fbeedb" },
+      "gym": { "floor": "#c98b4e", "court": true, "wall": "#eaf0f5" },
+      "admin": { "floor": "#dcd5c9", "floorStyle": "tile", "wall": "#eceff1" },
+      "market": { "floor": "#e3e7ea", "floorStyle": "tile", "wall": "#f2f5f6" }
+    }
+  },
+  "campusOutline": [
+    [
+      181.5,
+      120.3
+    ],
+    [
+      197.9,
+      56.2
+    ],
+    [
+      198.2,
+      14.1
+    ],
+    [
+      202,
+      14
+    ],
+    [
+      201.9,
+      -24.5
+    ],
+    [
+      205.1,
+      -27.7
+    ],
+    [
+      183.4,
+      -57.6
+    ],
+    [
+      185.9,
+      -70.2
+    ],
+    [
+      181.1,
+      -71.5
+    ],
+    [
+      206.6,
+      -175
+    ],
+    [
+      -50.1,
+      -245.6
+    ],
+    [
+      -203.6,
+      -289.9
+    ],
+    [
+      -308.5,
+      -317.9
+    ],
+    [
+      -319.9,
+      -304.9
+    ],
+    [
+      -384.3,
+      -134.5
+    ],
+    [
+      -399,
+      -95.5
+    ],
+    [
+      -462.9,
+      73.7
+    ],
+    [
+      -448.7,
+      101.7
+    ],
+    [
+      24.7,
+      250.6
+    ],
+    [
+      36.2,
+      216.7
+    ],
+    [
+      41.8,
+      205.6
+    ],
+    [
+      59.8,
+      178
+    ],
+    [
+      50.4,
+      156.7
+    ],
+    [
+      58.1,
+      153.3
+    ],
+    [
+      181,
+      153.6
+    ]
+  ],
+  "roads": [
+    {
+      "id": "r-south",
+      "kind": "main",
+      "width": 9,
+      "points": [
+        [
+          -398.4,
+          71.7
+        ],
+        [
+          3.3,
+          194.5
+        ]
+      ]
+    },
+    {
+      "id": "r-north",
+      "kind": "main",
+      "width": 9,
+      "points": [
+        [
+          -293.1,
+          -272.6
+        ],
+        [
+          108.5,
+          -149.8
+        ]
+      ]
+    },
+    {
+      "id": "r-west",
+      "kind": "main",
+      "width": 9,
+      "points": [
+        [
+          -293.1,
+          -272.6
+        ],
+        [
+          -398.4,
+          71.7
+        ]
+      ]
+    },
+    {
+      "id": "r-east",
+      "kind": "main",
+      "width": 9,
+      "points": [
+        [
+          108.5,
+          -149.8
+        ],
+        [
+          3.3,
+          194.5
+        ]
+      ]
+    },
+    {
+      "id": "r-gate",
+      "kind": "main",
+      "width": 10,
+      "points": [
+        [
+          -180.2,
+          179.1
+        ],
+        [
+          -168.8,
+          141.8
+        ]
+      ]
+    },
+    {
+      "id": "r-mid",
+      "kind": "main",
+      "width": 8,
+      "points": [
+        [
+          -367.1,
+          -30.7
+        ],
+        [
+          34.6,
+          92.1
+        ]
+      ]
+    },
+    {
+      "id": "r-axis",
+      "kind": "main",
+      "width": 9,
+      "points": [
+        [
+          -149.8,
+          79.7
+        ],
+        [
+          -137.6,
+          39.5
+        ]
+      ]
+    },
+    {
+      "id": "r-living",
+      "kind": "main",
+      "width": 8,
+      "points": [
+        [
+          -77.9,
+          -206.8
+        ],
+        [
+          -151.9,
+          35.1
+        ]
+      ]
+    },
+    {
+      "id": "r-dorm",
+      "kind": "path",
+      "width": 7,
+      "points": [
+        [
+          -309.2,
+          -220
+        ],
+        [
+          -160,
+          -174.4
+        ]
+      ]
+    },
+    {
+      "id": "r-teach",
+      "kind": "path",
+      "width": 7,
+      "points": [
+        [
+          -102.8,
+          -125.5
+        ],
+        [
+          83.7,
+          -68.5
+        ]
+      ]
+    },
+    {
+      "id": "r-track",
+      "kind": "path",
+      "width": 5,
+      "points": [
+        [
+          53.9,
+          29
+        ],
+        [
+          74.9,
+          35.5
+        ]
+      ]
+    },
+    {
+      "id": "r-corridor",
+      "kind": "corridor",
+      "width": 5,
+      "roof": true,
+      "points": [
+        [
+          -134.9,
+          -20.3
+        ],
+        [
+          -61.3,
+          2.2
+        ]
+      ]
+    }
+  ],
+  "plazas": [
+    {
+      "id": "p-gate",
+      "kind": "plaza",
+      "points": [
+        [
+          -192.9,
+          66.5
+        ],
+        [
+          -106.8,
+          92.8
+        ],
+        [
+          -126.1,
+          155.9
+        ],
+        [
+          -212.2,
+          129.6
+        ]
+      ]
+    },
+    {
+      "id": "p-lib",
+      "kind": "plaza",
+      "points": [
+        [
+          -47.1,
+          -51
+        ],
+        [
+          67.6,
+          -15.9
+        ],
+        [
+          35.7,
+          88.3
+        ],
+        [
+          -79,
+          53.2
+        ]
+      ]
+    },
+    {
+      "id": "p-dorm",
+      "kind": "plaza",
+      "points": [
+        [
+          -283.6,
+          -235.2
+        ],
+        [
+          -173.7,
+          -201.6
+        ],
+        [
+          -186.5,
+          -159.5
+        ],
+        [
+          -296.5,
+          -193.1
+        ]
+      ]
+    },
+    {
+      "id": "p-court",
+      "kind": "plaza",
+      "points": [
+        [
+          -325.5,
+          -18
+        ],
+        [
+          -239.4,
+          8.4
+        ],
+        [
+          -256.1,
+          68.1
+        ],
+        [
+          -342.2,
+          41.8
+        ]
+      ]
+    }
+  ],
+  "buildings": [
+    {
+      "id": "gate",
+      "name": "校门",
+      "type": "gate",
+      "x": -179.7,
+      "z": 177.2,
+      "rotationDeg": -17,
+      "w": 26,
+      "d": 4,
+      "height": 9
+    },
+    {
+      "id": "admin",
+      "name": "行政楼",
+      "type": "admin",
+      "x": -233.2,
+      "z": 85.6,
+      "rotationDeg": -17,
+      "w": 56,
+      "d": 20,
+      "floors": 5,
+      "roof": "gable",
+      "door": "E",
+      "interior": {
+        "type": "hall",
+        "furniture": "admin"
+      }
+    },
+    {
+      "id": "library",
+      "name": "图书馆",
+      "type": "library",
+      "x": -1.5,
+      "z": 4.8,
+      "rotationDeg": -17,
+      "roof": "gable",
+      "door": "S",
+      "parts": [
+        {
+          "dx": 0,
+          "dz": 0,
+          "w": 60,
+          "d": 34,
+          "floors": 5
+        },
+        {
+          "dx": -40,
+          "dz": 8,
+          "w": 20,
+          "d": 18,
+          "floors": 3
+        },
+        {
+          "dx": 40,
+          "dz": 8,
+          "w": 20,
+          "d": 18,
+          "floors": 3
+        }
+      ],
+      "towers": [
+        {
+          "dx": 0,
+          "dz": -6,
+          "radius": 7,
+          "extraFloors": 4
+        }
+      ],
+      "interior": {
+        "type": "hall",
+        "furniture": "library"
+      }
+    },
+    {
+      "id": "academic",
+      "name": "教学楼",
+      "type": "academic",
+      "x": 13.2,
+      "z": -43,
+      "rotationDeg": -17,
+      "w": 150,
+      "d": 20,
+      "floors": 6,
+      "roof": "gable",
+      "door": "S",
+      "towers": [
+        {
+          "dx": -72,
+          "dz": 0,
+          "radius": 5.5,
+          "extraFloors": 2
+        },
+        {
+          "dx": 72,
+          "dz": 0,
+          "radius": 5.5,
+          "extraFloors": 2
+        }
+      ],
+      "interior": {
+        "type": "classrooms",
+        "roomName": "教室"
+      }
+    },
+    {
+      "id": "lab",
+      "name": "实训楼",
+      "type": "lab",
+      "x": 32.2,
+      "z": -105.2,
+      "rotationDeg": -17,
+      "w": 90,
+      "d": 24,
+      "floors": 6,
+      "roof": "flat",
+      "door": "S",
+      "interior": {
+        "type": "classrooms",
+        "roomName": "实训室",
+        "furniture": "lab"
+      }
+    },
+    {
+      "id": "canteen",
+      "name": "食堂",
+      "type": "canteen",
+      "x": -129.4,
+      "z": -165,
+      "rotationDeg": -17,
+      "w": 60,
+      "d": 44,
+      "floors": 3,
+      "roof": "gable",
+      "door": "E",
+      "interior": {
+        "type": "hall",
+        "furniture": "canteen"
+      }
+    },
+    {
+      "id": "dorm-1",
+      "name": "1 号宿舍楼",
+      "type": "dorm",
+      "x": -252.6,
+      "z": -234.1,
+      "rotationDeg": -17,
+      "w": 50,
+      "d": 15,
+      "floors": 9,
+      "roof": "flat",
+      "door": "S",
+      "interior": {
+        "type": "dorm"
+      }
+    },
+    {
+      "id": "dorm-2",
+      "name": "2 号宿舍楼",
+      "type": "dorm",
+      "x": -195.2,
+      "z": -216.5,
+      "rotationDeg": -17,
+      "w": 50,
+      "d": 15,
+      "floors": 9,
+      "roof": "flat",
+      "door": "S",
+      "interior": {
+        "type": "dorm"
+      }
+    },
+    {
+      "id": "dorm-3",
+      "name": "3 号宿舍楼",
+      "type": "dorm",
+      "x": -270.1,
+      "z": -176.7,
+      "rotationDeg": -17,
+      "w": 50,
+      "d": 15,
+      "floors": 9,
+      "roof": "flat",
+      "door": "N",
+      "interior": {
+        "type": "dorm"
+      }
+    },
+    {
+      "id": "dorm-4",
+      "name": "4 号宿舍楼",
+      "type": "dorm",
+      "x": -212.8,
+      "z": -159.2,
+      "rotationDeg": -17,
+      "w": 50,
+      "d": 15,
+      "floors": 9,
+      "roof": "flat",
+      "door": "N",
+      "interior": {
+        "type": "dorm"
+      }
+    },
+    {
+      "id": "market",
+      "name": "生活服务中心",
+      "type": "market",
+      "x": -144.2,
+      "z": -85.9,
+      "rotationDeg": -17,
+      "w": 40,
+      "d": 24,
+      "floors": 2,
+      "roof": "flat",
+      "door": "E",
+      "interior": {
+        "type": "hall",
+        "furniture": "market"
+      }
+    },
+    {
+      "id": "gym",
+      "name": "体育馆",
+      "type": "gym",
+      "x": 134.6,
+      "z": -105.2,
+      "rotationDeg": -17,
+      "w": 60,
+      "d": 40,
+      "floors": 3,
+      "height": 12,
+      "roof": "arch",
+      "door": "W",
+      "interior": {
+        "type": "hall",
+        "furniture": "gym"
+      }
+    }
+  ],
+  "sports": [
+    {
+      "id": "track",
+      "kind": "track",
+      "x": 118.9,
+      "z": 48.9,
+      "length": 176,
+      "width": 93,
+      "rotationDeg": 73
+    },
+    {
+      "id": "court-1",
+      "kind": "court",
+      "x": -312.4,
+      "z": 30,
+      "length": 28,
+      "width": 15,
+      "rotationDeg": -17
+    },
+    {
+      "id": "court-2",
+      "kind": "court",
+      "x": -274.2,
+      "z": 41.7,
+      "length": 28,
+      "width": 15,
+      "rotationDeg": -17
+    }
+  ],
+  "trees": {
+    "seed": 20261225,
+    "scatter": [
+      {
+        "area": "road-side",
+        "roadId": "r-south",
+        "spacing": 16
+      },
+      {
+        "area": "road-side",
+        "roadId": "r-north",
+        "spacing": 16
+      },
+      {
+        "area": "road-side",
+        "roadId": "r-west",
+        "spacing": 16
+      },
+      {
+        "area": "road-side",
+        "roadId": "r-east",
+        "spacing": 16
+      },
+      {
+        "area": "road-side",
+        "roadId": "r-mid",
+        "spacing": 16
+      },
+      {
+        "area": "road-side",
+        "roadId": "r-living",
+        "spacing": 16
+      },
+      {
+        "area": "road-side",
+        "roadId": "r-gate",
+        "spacing": 16
+      },
+      {
+        "id": "l-north",
+        "area": "poly",
+        "points": [
+          [
+            -276.9,
+            -257.2
+          ],
+          [
+            96.1,
+            -143.2
+          ],
+          [
+            77.1,
+            -81
+          ],
+          [
+            -295.9,
+            -195
+          ]
+        ],
+        "count": 46
+      },
+      {
+        "id": "l-southwest",
+        "area": "poly",
+        "points": [
+          [
+            -356.8,
+            -12.9
+          ],
+          [
+            -194.3,
+            36.8
+          ],
+          [
+            -218.8,
+            117.1
+          ],
+          [
+            -381.4,
+            67.4
+          ]
+        ],
+        "count": 34
+      },
+      {
+        "id": "l-south",
+        "area": "poly",
+        "points": [
+          [
+            -89.1,
+            69
+          ],
+          [
+            20.9,
+            102.6
+          ],
+          [
+            -3.6,
+            182.9
+          ],
+          [
+            -113.6,
+            149.3
+          ]
+        ],
+        "count": 30
+      },
+      {
+        "id": "l-west",
+        "area": "poly",
+        "points": [
+          [
+            -115,
+            -68.6
+          ],
+          [
+            -53.8,
+            -49.9
+          ],
+          [
+            -83.6,
+            47.6
+          ],
+          [
+            -144.8,
+            28.9
+          ]
+        ],
+        "count": 14
+      },
+      {
+        "id": "l-east",
+        "area": "poly",
+        "points": [
+          [
+            72.5,
+            -11.3
+          ],
+          [
+            84.9,
+            -7.5
+          ],
+          [
+            55.1,
+            90
+          ],
+          [
+            42.7,
+            86.2
+          ]
+        ],
+        "count": 10
+      },
+      {
+        "id": "l-northeast",
+        "area": "poly",
+        "points": [
+          [
+            95.9,
+            -87.8
+          ],
+          [
+            171.4,
+            -64.7
+          ],
+          [
+            163.8,
+            -39.8
+          ],
+          [
+            88.3,
+            -62.9
+          ]
+        ],
+        "count": 12
+      },
+      {
+        "id": "l-east-south",
+        "area": "poly",
+        "points": [
+          [
+            35.4,
+            123.7
+          ],
+          [
+            59.3,
+            131.1
+          ],
+          [
+            38.8,
+            198
+          ],
+          [
+            14.9,
+            190.7
+          ]
+        ],
+        "count": 10
+      },
+      {
+        "id": "l-west-mid",
+        "area": "poly",
+        "points": [
+          [
+            -314.2,
+            -169.3
+          ],
+          [
+            -185.1,
+            -129.8
+          ],
+          [
+            -223.1,
+            -5.5
+          ],
+          [
+            -352.2,
+            -45
+          ]
+        ],
+        "count": 28
+      }
+    ]
+  },
+  "lamps": {
+    "spacing": 34,
+    "roadIds": [
+      "r-south",
+      "r-north",
+      "r-west",
+      "r-east",
+      "r-mid",
+      "r-living"
+    ]
+  },
+  "pois": [
+    {
+      "id": "poi-gate",
+      "buildingId": "gate",
+      "name": "校门",
+      "type": "gate",
+      "icon": "🏫",
+      "summary": "校园主入口，面向滨海大道",
+      "detail": "从校门进入后是礼仪广场与行政楼，沿中轴路向北可到达教学区。",
+      "tags": [
+        "入口",
+        "访客"
+      ],
+      "entry": [
+        -176.7,
+        167.7
+      ]
+    },
+    {
+      "id": "poi-admin",
+      "buildingId": "admin",
+      "name": "行政楼",
+      "type": "admin",
+      "icon": "🏛️",
+      "summary": "学校行政与教务办公场所",
+      "detail": "办理学籍、缴费、证明等事务的办公楼，位于礼仪广场西侧。",
+      "tags": [
+        "办公",
+        "教务"
+      ]
+    },
+    {
+      "id": "poi-library",
+      "buildingId": "library",
+      "name": "图书馆",
+      "type": "library",
+      "icon": "📚",
+      "summary": "H 区一至五层，藏书约 85 万册",
+      "detail": "全馆约 1.1 万平方米，阅览座位 560 余个，采用欧式连体设计风格。",
+      "tags": [
+        "自习",
+        "借阅"
+      ],
+      "openHours": "08:00–22:00"
+    },
+    {
+      "id": "poi-academic",
+      "buildingId": "academic",
+      "name": "教学楼",
+      "type": "academic",
+      "icon": "🏰",
+      "summary": "城堡式连体教学楼，公共课与专业教室",
+      "detail": "教学楼建筑面积近 9 万平方米，配有多媒体教室与中央空调，两端设塔楼。",
+      "tags": [
+        "上课",
+        "教室"
+      ]
+    },
+    {
+      "id": "poi-lab",
+      "buildingId": "lab",
+      "name": "实训楼",
+      "type": "lab",
+      "icon": "💻",
+      "summary": "六个专业群实训基地，40 间实训室",
+      "detail": "软件技术、游戏动漫与 VR、人工智能、经济管理、建筑工程、公共基础等专业实训室集中于此。",
+      "tags": [
+        "实训",
+        "机房"
+      ]
+    },
+    {
+      "id": "poi-canteen",
+      "buildingId": "canteen",
+      "name": "食堂",
+      "type": "canteen",
+      "icon": "🍜",
+      "summary": "约 1.05 万平方米，可容纳近 2000 人就餐",
+      "detail": "设自选餐厅与各类风味档口，支持人脸识别结算，餐具自动清洗。",
+      "tags": [
+        "就餐"
+      ],
+      "openHours": "06:30–21:00"
+    },
+    {
+      "id": "poi-dorm",
+      "buildingId": "dorm-1",
+      "name": "学生宿舍区",
+      "type": "dorm",
+      "icon": "🛏️",
+      "summary": "四栋宿舍楼，配电梯与门禁",
+      "detail": "每间宿舍配独立卫生间、空调、洗衣机与 24 小时热水，上床下桌。",
+      "tags": [
+        "住宿"
+      ]
+    },
+    {
+      "id": "poi-market",
+      "buildingId": "market",
+      "name": "生活服务中心",
+      "type": "market",
+      "icon": "🛒",
+      "summary": "超市与生活服务",
+      "detail": "提供日用百货、文具与快递等生活服务，紧邻风雨长廊。",
+      "tags": [
+        "购物",
+        "服务"
+      ]
+    },
+    {
+      "id": "poi-gym",
+      "buildingId": "gym",
+      "name": "体育馆",
+      "type": "gym",
+      "icon": "🏀",
+      "summary": "室内体育场馆",
+      "detail": "可开展篮球、羽毛球等室内项目，雨天也能上体育课。",
+      "tags": [
+        "运动"
+      ]
+    },
+    {
+      "id": "poi-track",
+      "sportId": "track",
+      "name": "田径场",
+      "type": "track",
+      "icon": "🏃",
+      "summary": "标准 400 米跑道与足球场",
+      "detail": "红土色跑道环绕标准足球场，傍晚是跑步与散步的主要场所。",
+      "tags": [
+        "运动",
+        "跑步"
+      ]
+    },
+    {
+      "id": "poi-court",
+      "sportId": "court-1",
+      "name": "篮球场",
+      "type": "court",
+      "icon": "⛹️",
+      "summary": "室外篮球场",
+      "detail": "两片室外标准篮球场，课后与周末向学生开放。",
+      "tags": [
+        "运动",
+        "篮球"
+      ]
+    }
+  ],
+  "player": {
+    "start": {
+      "x": -173.2,
+      "z": 156.2,
+      "headingDeg": 17
+    },
+    "gender": "male",
+    "speed": 6,
+    "runSpeed": 12,
+    "radius": 0.4,
+    "apronLength": 6,
+    "apronWidth": 8
+  },
+  "bikes": {
+    "seed": 20261225,
+    "count": 14,
+    "spacing": 46,
+    "color": "#f5b83d",
+    "speed": 9,
+    "runSpeed": 14,
+    "roadIds": [
+      "r-south",
+      "r-north",
+      "r-west",
+      "r-east",
+      "r-mid",
+      "r-living",
+      "r-axis",
+      "r-gate"
+    ]
+  },
+  "students": {
+    "seed": 7,
+    "count": 16,
+    "greetingChance": 0.6,
+    "greetingCooldown": 20,
+    "greetings": [
+      "你好呀！",
+      "同学你好！",
+      "早上好！",
+      "去哪儿呀？",
+      "今天也加油！",
+      "需要帮忙吗？"
+    ]
+  },
+  "camera": {
+    "overview": {
+      "target": [
+        -105.2,
+        -32.2
+      ],
+      "distance": 560,
+      "pitchDeg": 52,
+      "azimuthDeg": -17,
+      "minDistance": 90,
+      "maxDistance": 1000
+    },
+    "follow": {
+      "distance": 14,
+      "pitchDeg": 28,
+      "minDistance": 4,
+      "maxDistance": 45
+    },
+    "interior": {
+      "distance": 24,
+      "pitchDeg": 55,
+      "minDistance": 4,
+      "maxDistance": 42
+    }
+  },
+  "lights": {
+    "ambient": {
+      "color": "#ffffff",
+      "intensity": 1.5
+    },
+    "sun": {
+      "color": "#fff3dc",
+      "intensity": 2.2,
+      "position": [
+        160,
+        260,
+        120
+      ]
+    }
+  }
+}
